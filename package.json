@@ -1,0 +1,50 @@
+{
+  "name": "ai-code-review",
+  "version": "0.1.0",
+  "description": "🤖 AI Code Review Bot — 基于 Claude API 的 GitHub PR 自动代码审查机器人",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/ tests/",
+    "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\""
+  },
+  "keywords": [
+    "github-app",
+    "code-review",
+    "ai",
+    "claude",
+    "probot",
+    "automation"
+  ],
+  "license": "MIT",
+  "author": "",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "js-yaml": "^4.1.0",
+    "minimatch": "^9.0.0",
+    "p-map": "^7.0.0",
+    "p-retry": "^6.2.0",
+    "probot": "^13.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.14.0",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.13.0",
+    "@typescript-eslint/parser": "^7.13.0",
+    "prettier": "^3.3.0",
+    "tsx": "^4.15.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0",
+    "nock": "^13.5.0",
+    "smee-client": "^2.0.0"
+  }
+}
